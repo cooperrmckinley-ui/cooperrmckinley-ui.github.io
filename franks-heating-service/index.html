@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Frank's Heating Service | Heating & Cooling in Detroit, MI</title>
+<style>
+:root{--main:#12324f;--accent:#e8622c}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;color:#1d232a;background:#f6f5f2}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+.demo{background:#fff3c4;color:#5a4a00;font-size:13px;text-align:center;padding:7px 12px}
+.hero{background:linear-gradient(160deg,var(--main),#0b0f14 130%);color:#fff;padding:56px 0 64px}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;opacity:.75;margin:0 0 10px}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.05;margin:0 0 14px}
+.lead{font-size:19px;max-width:560px;opacity:.9;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.primary{background:var(--accent);color:#fff}.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+section{padding:48px 0}h2{font-size:26px;margin:0 0 20px;color:var(--main)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.svc{background:#fff;border-radius:12px;padding:18px 18px 18px 50px;position:relative;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.svc:before{content:"";position:absolute;left:18px;top:21px;width:18px;height:18px;border-radius:50%;background:var(--accent)}
+.band{background:#fff}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:start}
+.card{background:#f6f5f2;border-radius:14px;padding:22px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:12px}
+input,textarea{display:block;width:100%;margin-top:5px;padding:11px;border:1px solid #c9c6bf;border-radius:8px;font:inherit;background:#fff}
+.small{font-size:13px;color:#6b6f75;margin:10px 0 0}a{color:var(--main)}
+footer{text-align:center;font-size:14px;color:#6b6f75;padding:28px 0 40px}
+</style></head><body>
+<div class="demo">Free demo site made for Frank's Heating Service. Not affiliated with or endorsed by the business.</div>
+<header class="hero"><div class="wrap">
+<p class="kicker">Heating & Cooling &middot; Detroit, MI</p>
+<h1>Frank's Heating Service</h1>
+<p class="lead">Heating and cooling service for Detroit and nearby. Repairs, replacements and tune-ups.</p>
+<div class="cta"><a class="btn primary" href="tel:+13138460911">Call (313) 846-0911</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
+</div></header>
+<section><div class="wrap"><h2>What we do</h2><div class="grid"><div class="svc">Furnace repair</div><div class="svc">Furnace replacement</div><div class="svc">Seasonal tune-ups</div><div class="svc">Thermostats & controls</div></div></div></section>
+<section class="band"><div class="wrap two">
+<div><h2>Find us</h2><p>16810 W Warren Ave<br>Detroit, MI 48228</p><p><a href="tel:+13138460911">(313) 846-0911</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=Frank%27s%20Heating%20Service%2016810%20W%20Warren%20Ave%2C%20Detroit%2C%20MI%2048228">Get directions &rarr;</a></p></div>
+<form id="quote" class="card"><h2>Free quote</h2>
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>Your phone<input name="p" type="tel" required autocomplete="tel"></label>
+<label>What do you need?<textarea name="m" rows="3" required></textarea></label>
+<button class="btn primary" type="submit">Send request</button>
+<p class="small">Opens a text message to Frank's Heating Service with your request.</p></form>
+</div></section>
+<footer>&copy; 2026 Frank's Heating Service &middot; Detroit, Michigan</footer>
+<script>
+document.getElementById('quote').addEventListener('submit', function (e) {
+  e.preventDefault(); var f = e.target;
+  var body = 'Quote request from ' + f.n.value + ' (' + f.p.value + '): ' + f.m.value;
+  location.href = 'sms:+13138460911?&body=' + encodeURIComponent(body);
+});
+</script>
+</body></html>
